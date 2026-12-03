@@ -51,10 +51,10 @@
 
 <h3 align="center">📊 GitHub Stats</h3>
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=thesanjayoff&show_icons=true&theme=dark&hide_border=true&card_width=800" alt="GitHub Stats" width="100%" />
+  <img src="https://github-readme-stats-sigma-eight.vercel.app/api?username=thesanjayoff&show_icons=true&theme=dark&hide_border=true&card_width=800" alt="GitHub Stats" width="100%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=thesanjayoff&layout=compact&theme=dark&hide_border=true&card_width=800" alt="Top Languages" width="100%" />
+  <img src="https://github-readme-stats-sigma-eight.vercel.app/api/top-langs/?username=thesanjayoff&layout=compact&theme=dark&hide_border=true&card_width=800" alt="Top Languages" width="100%" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=thesanjayoff&theme=dark&hide_border=true" alt="GitHub Streak Stats" width="100%" />
